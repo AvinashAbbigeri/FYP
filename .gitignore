@@ -1,0 +1,52 @@
+# -------------------------
+# General
+# -------------------------
+.DS_Store
+*.log
+*.tmp
+*.swp
+
+# -------------------------
+# Go
+# -------------------------
+# Go build binaries
+agent
+server
+*.exe
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# -------------------------
+# eBPF
+# -------------------------
+# Optional: ignore generated object files if rebuilt
+# (Keep this commented if you want to commit ram_monitor.o)
+# *.o
+
+# -------------------------
+# Node / React
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production build output
+build/
+dist/
+
+# -------------------------
+# Firebase / Secrets
+# -------------------------
+Server/serviceAccountKey.json
+
+# -------------------------
+# Environment files
+# -------------------------
+.env
+.env.local
+.env.production
+.env.development
